@@ -10,12 +10,12 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Tracker">
+        android:theme="@style/Theme.Money_Tracker">
 
 
         <!-- Главный экран -->
         <activity
-            android:name=".StartActivity"
+            android:name="com.example.tracker.StartActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -23,8 +23,8 @@
             </intent-filter>
         </activity>
 
-        <activity android:name=".ProfileSetupActivity" />
-        <activity android:name=".MainActivity" />
+        <activity android:name="com.example.tracker.ProfileSetupActivity" />
+        <activity android:name="com.example.tracker.MainActivity" />
 
     </application>
 
