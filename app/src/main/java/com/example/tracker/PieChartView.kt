@@ -18,11 +18,10 @@ class PieChartView @JvmOverloads constructor(
     private val strokePaint = Paint(Paint.ANTI_ALIAS_FLAG)
 
     // Colors for categories
-    private val dreamColor = Color.parseColor("#F8EDE7")
-    private val foodColor = Color.parseColor("#EEF8F7")
-    private val funColor = Color.parseColor("#ECE9F2")
-
-    private val transportColor = Color.parseColor("#E3F2FD")
+    private val dreamColor = context.resources.getColor(R.color.dream_color)
+    private val foodColor = context.resources.getColor(R.color.food_color)
+    private val funColor = context.resources.getColor(R.color.fun_color)
+    private val transportColor = context.resources.getColor(R.color.transport_color)
 
     // defoult values
     private var dreamValue = 0f

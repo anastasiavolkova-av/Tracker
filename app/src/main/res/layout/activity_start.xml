@@ -34,9 +34,10 @@
     <Button
         android:id="@+id/btnStart"
         style="@style/PrimaryButton"
-        android:fontFamily="@font/mulish"
+        android:background="@drawable/button_primary_background"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:fontFamily="@font/mulish"
         android:text="@string/start_tracking" />
 
 </LinearLayout>

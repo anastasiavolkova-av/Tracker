@@ -73,6 +73,7 @@
         android:fontFamily="@font/mulish"
         android:layout_width="291dp"
         android:layout_height="66dp"
+        android:background="@drawable/button_primary_background"
         android:text="@string/continue_button" />
 
 </LinearLayout>

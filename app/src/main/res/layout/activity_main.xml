@@ -52,7 +52,7 @@
                 android:layout_height="311dp"
                 android:gravity="center">
 
-                <com.example.money_tracker.PieChartView
+                <com.example.tracker.PieChartView
                     android:id="@+id/pieChart"
                     android:layout_width="match_parent"
                     android:layout_height="231dp"
@@ -212,10 +212,9 @@
                     android:id="@+id/etDream"
                     android:layout_width="match_parent"
                     android:layout_height="47dp"
-                    android:background="@drawable/edittext_background"
                     android:fontFamily="@font/mulish"
                     android:hint="@string/hint_enter_amount"
-                    android:layout_marginStart="8dp"
+                    style="@style/InputField"
                     android:inputType="number" />
 
                 <!-- Категория 2 -->
@@ -235,9 +234,9 @@
                     android:id="@+id/etFood"
                     android:layout_width="match_parent"
                     android:layout_height="47dp"
-                    android:background="@drawable/edittext_background"
                     android:hint="@string/hint_enter_amount"
                     android:fontFamily="@font/mulish"
+                    style="@style/InputField"
                     android:layout_marginStart="8dp"
                     android:inputType="number" />
 
@@ -260,6 +259,7 @@
                     android:layout_height="47dp"
                     android:background="@drawable/edittext_background"
                     android:hint="@string/hint_enter_amount"
+                    style="@style/InputField"
                     android:fontFamily="@font/mulish"
                     android:layout_marginStart="8dp"
                     android:inputType="number" />
@@ -280,10 +280,10 @@
                     android:id="@+id/etTransport"
                     android:layout_width="match_parent"
                     android:layout_height="47dp"
-                    android:background="@drawable/edittext_background"
                     android:hint="@string/hint_enter_amount"
                     android:layout_marginStart="8dp"
                     android:fontFamily="@font/mulish"
+                    style="@style/InputField"
                     android:inputType="number" />
 
                 <!-- Кнопка сохранения -->
@@ -292,14 +292,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="24dp"
-                    android:backgroundTint="#92C3C0"
+                    style="@style/PrimaryButton"
+                    android:background="@drawable/button_primary_background"
                     android:fontFamily="@font/mulish"
                     android:text="@string/save_button" />
             </LinearLayout>
         </ScrollView>
     </FrameLayout>
 
-    <!-- 🔹 Нижнее меню -->
     <LinearLayout
         android:id="@+id/bottomMenu"
         android:layout_width="match_parent"
